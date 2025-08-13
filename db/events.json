@@ -1,0 +1,80 @@
+[
+  {
+    "id": "evt-001",
+    "title": "After Party Techno",
+    "description": "La mejor música electrónica con DJs internacionales en un lugar exclusivo. Contaremos con la presencia de DJ Snake y Martin Garrix en una noche inolvidable. Dress code: elegante sport.",
+    "image": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80",
+    "location": "Palermo, BA",
+    "venue": "Niceto Club, Palermo, BA",
+    "date": "2024-06-24T23:00:00",
+    "price": 1500,
+    "categoryId": "1",
+    "organizerId": "2",
+    "featured": true
+  },
+  {
+    "id": "evt-002",
+    "title": "Noche de Cócteles",
+    "description": "Degustación de cócteles premium con mixólogos profesionales.",
+    "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+    "location": "Recoleta, BA",
+    "venue": "Recoleta, BA",
+    "date": "2024-06-23T21:00:00",
+    "price": 2000,
+    "categoryId": "2",
+    "organizerId": "2",
+    "featured": true
+  },
+  {
+    "id": "evt-003",
+    "title": "Cena con Música en Vivo",
+    "description": "Menú degustación con show de jazz en vivo en un ambiente íntimo.",
+    "image": "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+    "location": "San Telmo, BA",
+    "venue": "San Telmo, BA",
+    "date": "2024-06-25T20:30:00",
+    "price": 2500,
+    "categoryId": "3",
+    "organizerId": "2",
+    "featured": true
+  },
+  {
+    "id": "evt-004",
+    "title": "Fiesta Retro 90s",
+    "description": "La mejor música de los 90s en un ambiente único",
+    "image": "",
+    "location": "Buenos Aires",
+    "venue": "To be confirmed",
+    "date": "2024-06-26T22:00:00",
+    "price": 1000,
+    "categoryId": "1",
+    "organizerId": "2",
+    "featured": false
+  },
+  {
+    "id": "evt-005",
+    "title": "Noche de Karaoke",
+    "description": "Demuestra tu talento o diviértete cantando con amigos",
+    "image": "",
+    "location": "Buenos Aires",
+    "venue": "To be confirmed",
+    "date": "2024-06-28T21:00:00",
+    "price": 500,
+    "categoryId": "1",
+    "organizerId": "2",
+    "featured": false
+  },
+  {
+    "id": "evt-006",
+    "title": "Stand Up Comedy",
+    "description": "Los mejores comediantes de Argentina en un solo lugar",
+    "image": "",
+    "location": "Buenos Aires",
+    "venue": "To be confirmed",
+    "date": "2024-06-30T21:30:00",
+    "price": 1200,
+    "categoryId": "4",
+    "organizerId": "2",
+    "featured": false
+  }
+]

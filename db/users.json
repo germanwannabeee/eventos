@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Juan Pérez",
+    "email": "juan.perez@example.com",
+    "password": "hashed_password_placeholder_1",
+    "profilePicture": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Fiestas VIP Argentina",
+    "email": "contacto@fiestasvip.com.ar",
+    "password": "hashed_password_placeholder_2",
+    "profilePicture": "https://randomuser.me/api/portraits/men/41.jpg"
+  }
+]
